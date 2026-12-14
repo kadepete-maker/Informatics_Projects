@@ -1,0 +1,14 @@
+body {
+  background-color: #000000;
+  font-family: monospace, Serif;
+  color: #FF0000;
+}
+
+.dropdown {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px;
+  width: 250px;
+  background-color: #150000;
+  margin-bottom: 8px;
+}
